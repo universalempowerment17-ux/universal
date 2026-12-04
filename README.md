@@ -1,4 +1,4 @@
-# Universal Empowerment Foundation Website - Freelance
+# Universal Empowerment Foundation Website - 
 
 Static NGO website built with React, Tailwind CSS, Sanity CMS, and Firebase Hosting.
 
